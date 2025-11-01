@@ -4,8 +4,6 @@ Hey there, awesome developer! 👋
 Welcome to **PuffAdders**, an open-source community of builders, dreamers and innovators.  
 We’re excited to have you join us — let’s make something amazing together! 🚀
 
----
-
 ## 💡 What is PuffAdders?
 
 PuffAdders is a student-led open-source group passionate about:
@@ -16,8 +14,6 @@ PuffAdders is a student-led open-source group passionate about:
 
 This repository is our **onboarding space** for all new members.  
 If you’re here, you’re already part of something great!
-
----
 
 ## 🪪 How to Join
 
